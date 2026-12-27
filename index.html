@@ -3,51 +3,418 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>개인정보처리방침 — 루미나 포커스 (Lumina Focus)</title>
+  <title>루미나 포커스 (Lumina Focus) — 딥 워크 타이머 &amp; 실시간 앰비언트 사운드</title>
+  <meta name="description" content="몰입할수록 빛나는 나만의 별자리. 40Hz 감마파·빗소리 실시간 5채널 사운드 믹서와 12주 집중 히트맵으로 완벽한 딥 워크를 경험하세요." />
+
+  <!-- Open Graph / Social Promo Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://qlemql.github.io/lumina-focus-legal/" />
+  <meta property="og:title" content="루미나 포커스 (Lumina Focus) — Deep Work Timer &amp; Ambient Soundscape" />
+  <meta property="og:description" content="Turn every minute of deep work into a glowing star. Real-time 5-channel ambient mixer, Focus Constellation &amp; 12-week heatmap." />
+  <meta property="og:image" content="https://qlemql.github.io/lumina-focus-legal/assets/feature_graphic_1024x500.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://qlemql.github.io/lumina-focus-legal/assets/feature_graphic_1024x500.png" />
+  <link rel="icon" type="image/png" href="./assets/icon_512.png" />
+
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #070913; color: #f8fafc; line-height: 1.7; max-width: 760px; margin: 0 auto; padding: 40px 20px; }
-    h1, h2 { color: #38bdf8; }
-    .card { background: #151c36; border: 1px solid #28345e; border-radius: 16px; padding: 24px; margin: 20px 0; }
-    a { color: #fde68a; }
-    hr { border: 0; border-top: 1px solid #28345e; margin: 32px 0; }
+    :root {
+      --bg: #070913;
+      --bg-elev: #0e1326;
+      --card: #151c36;
+      --border: #28345e;
+      --cyan: #38bdf8;
+      --violet: #a78bfa;
+      --gold: #fde68a;
+      --emerald: #34d399;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #151e42 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+    /* Nav */
+    nav {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(7, 9, 19, 0.78);
+      border-bottom: 1px solid rgba(40, 52, 94, 0.55);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; }
+    .brand img { width: 36px; height: 36px; border-radius: 10px; box-shadow: 0 0 18px rgba(56, 189, 248, 0.35); }
+    .nav-actions { display: flex; align-items: center; gap: 12px; }
+    .lang-btn {
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      padding: 7px 13px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .lang-btn:hover { border-color: var(--cyan); }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 56px;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center;
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--cyan); padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(34px, 5vw, 54px); line-height: 1.16; font-weight: 800;
+      letter-spacing: -0.025em; margin-bottom: 18px;
+    }
+    .gradient-text {
+      background: linear-gradient(95deg, var(--cyan), var(--violet), var(--gold));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-sub { font-size: 18px; color: var(--muted); max-width: 540px; margin-bottom: 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(95deg, var(--cyan), var(--violet));
+      color: #070913; font-weight: 800; font-size: 15px;
+      padding: 14px 26px; border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.28);
+      transition: transform 0.18s ease;
+    }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--card); border: 1px solid var(--border);
+      color: var(--text); font-weight: 600; font-size: 15px;
+      padding: 14px 22px; border-radius: 16px;
+    }
+    .btn-secondary:hover { border-color: var(--cyan); }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 18px; color: var(--muted); font-size: 13px; }
+    .trust-row span { display: inline-flex; align-items: center; gap: 6px; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); }
+
+    .hero-phone {
+      display: flex; justify-content: center; position: relative;
+    }
+    .hero-phone::before {
+      content: ""; position: absolute; inset: 10% 12%;
+      background: radial-gradient(circle, rgba(56,189,248,0.28), rgba(167,139,250,0.16), transparent 70%);
+      filter: blur(28px); z-index: 0;
+    }
+    .phone-frame {
+      position: relative; z-index: 1; width: 290px;
+      border-radius: 34px; padding: 8px;
+      background: linear-gradient(155deg, rgba(125,211,252,0.45), rgba(40,52,94,0.8));
+      box-shadow: 0 28px 60px rgba(0,0,0,0.65);
+    }
+    .phone-frame img { width: 100%; border-radius: 27px; display: block; }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .section-head { text-align: center; max-width: 660px; margin: 0 auto 42px; }
+    .section-head h2 { font-size: clamp(26px, 3.6vw, 38px); font-weight: 800; margin-bottom: 10px; }
+    .section-head p { color: var(--muted); font-size: 16px; }
+
+    /* Bento Features */
+    .bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 26px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover { border-color: rgba(56,189,248,0.55); transform: translateY(-2px); }
+    .card-icon {
+      width: 44px; height: 44px; border-radius: 13px; display: flex; align-items: center; justify-content: center;
+      font-size: 20px; margin-bottom: 16px;
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.28);
+    }
+    .card h3 { font-size: 18px; margin-bottom: 8px; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+
+    /* Screenshots Gallery */
+    .gallery {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px;
+    }
+    .shot {
+      background: var(--bg-elev); border: 1px solid var(--border);
+      border-radius: 22px; padding: 10px; text-align: center;
+    }
+    .shot img { width: 100%; border-radius: 14px; display: block; margin-bottom: 10px; }
+    .shot span { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+
+    /* Pricing */
+    .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; max-width: 920px; margin: 0 auto; }
+    .price-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 28px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .price-card.featured {
+      border: 2px solid var(--gold);
+      background: linear-gradient(180deg, rgba(253,230,138,0.08), var(--card));
+    }
+    .pill {
+      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 14px;
+      background: rgba(253,230,138,0.16); color: var(--gold);
+    }
+    .price-val { font-size: 30px; font-weight: 800; margin: 8px 0 6px; }
+    .price-sub { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(40, 52, 94, 0.55);
+      padding: 36px 0 48px; color: var(--muted); font-size: 13.5px;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a:hover { color: var(--cyan); }
+
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: revert; }
+
+    @media (max-width: 960px) {
+      .hero { grid-template-columns: 1fr; text-align: center; padding-top: 44px; }
+      .hero-sub { margin-left: auto; margin-right: auto; }
+      .cta-row, .trust-row { justify-content: center; }
+      .bento, .pricing { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+    }
   </style>
 </head>
 <body>
-  <h1>루미나 포커스 (Lumina Focus) 개인정보처리방침</h1>
-  <p>시행일: 2026년 12월 22일 · 개발자: KimDaniel</p>
+  <nav>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="./assets/icon_512.png" alt="Lumina Focus Icon" />
+        <span data-lang="ko">루미나 포커스</span>
+        <span data-lang="en">Lumina Focus</span>
+      </a>
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" type="button">EN / 한국어</button>
+        <a class="btn-primary" style="padding: 9px 16px; font-size: 13px; border-radius: 12px;"
+           href="https://play.google.com/store/apps/details?id=com.luminafocus.app" target="_blank" rel="noopener">
+          Google Play
+        </a>
+      </div>
+    </div>
+  </nav>
 
-  <div class="card">
-    <h2>1. 수집하는 개인정보 항목</h2>
-    <p><strong>루미나 포커스(com.luminafocus.app)</strong>는 회원가입이나 로그인을 요구하지 않으며, 사용자의 이름, 이메일, 위치, 연락처 등 어떠한 개인정보도 외부 서버로 수집하거나 전송하지 않습니다.</p>
-    <p>집중 세션 기록, 회고 메모, 일일 목표, 사운드 믹서 설정은 100% 사용자 기기의 내부 저장소(앱 전용 공간)에만 로컬로 보관됩니다.</p>
-  </div>
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <div class="badge">
+          <span data-lang="ko">✨ Android · 100% 오프라인 · 광고 제로</span>
+          <span data-lang="en">✨ Android · 100% Offline · Zero Ads</span>
+        </div>
+        <h1 data-lang="ko">몰입할수록 빛나는<br /><span class="gradient-text">나만의 집중 별자리</span></h1>
+        <h1 data-lang="en">Turn Deep Work Into a<br /><span class="gradient-text">Living Constellation</span></h1>
+        <p class="hero-sub" data-lang="ko">
+          셀레스티얼 크리스탈 타이머, 실시간 5채널 앰비언트 사운드 믹서, 12주 집중 히트맵까지. 공부·코딩·창작을 위한 프리미엄 딥 워크 스튜디오입니다.
+        </p>
+        <p class="hero-sub" data-lang="en">
+          A tactile celestial timer, real-time 5-channel procedural ambient sound mixer, and 12-week focus heatmap — crafted for students, developers, and creators.
+        </p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.luminafocus.app" target="_blank" rel="noopener">
+            <span data-lang="ko">Google Play에서 다운로드</span>
+            <span data-lang="en">Get it on Google Play</span>
+          </a>
+          <a class="btn-secondary" href="#screenshots">
+            <span data-lang="ko">실제 화면 보기</span>
+            <span data-lang="en">Explore Screens</span>
+          </a>
+        </div>
+        <div class="trust-row">
+          <span><i class="dot"></i><em data-lang="ko" style="font-style:normal;">회원가입 불필요</em><em data-lang="en" style="font-style:normal;">No Account Needed</em></span>
+          <span><i class="dot"></i><em data-lang="ko" style="font-style:normal;">7일 무료 체험</em><em data-lang="en" style="font-style:normal;">7-Day Free Trial</em></span>
+          <span><i class="dot"></i><em data-lang="ko" style="font-style:normal;">데이터 100% 로컬 저장</em><em data-lang="en" style="font-style:normal;">100% Local Privacy</em></span>
+        </div>
+      </div>
 
-  <div class="card">
-    <h2>2. 인앱 결제 및 구독</h2>
-    <p>Pro 구독 및 평생 이용권 결제는 전적으로 <strong>Google Play 결제 시스템(Google Play Billing)</strong>을 통해 안전하게 처리됩니다. 개발자는 사용자의 신용카드 정보나 결제 수단에 접근하거나 저장하지 않습니다.</p>
-  </div>
+      <div class="hero-phone">
+        <div class="phone-frame">
+          <img src="./assets/01_focus_timer.png" alt="Lumina Focus Celestial Timer" />
+        </div>
+      </div>
+    </section>
 
-  <div class="card">
-    <h2>3. 제3자 제공 및 광고</h2>
-    <p>본 앱은 제3자 광고 SDK를 포함하지 않으며, 어떠한 사용자 데이터도 제3자에게 판매하거나 공유하지 않습니다.</p>
-  </div>
+    <!-- Features -->
+    <section id="features">
+      <div class="section-head">
+        <h2 data-lang="ko">몰입을 방해하는 모든 것을 덜어냈습니다</h2>
+        <h2 data-lang="en">Engineered for Uninterrupted Flow</h2>
+        <p data-lang="ko">외부 스트리밍 없이 기기에서 실시간 합성되는 사운드와 시각적 성취 루프</p>
+        <p data-lang="en">Procedural on-device audio synthesis paired with visual habit momentum.</p>
+      </div>
+      <div class="bento">
+        <div class="card">
+          <div class="card-icon">💎</div>
+          <h3 data-lang="ko">셀레스티얼 크리스탈 타이머</h3>
+          <h3 data-lang="en">Celestial Crystal Timer</h3>
+          <p data-lang="ko">딥 워크·공부·코딩·독서·창작·명상 6개 테마와 15~180분 커스텀 타이머로 몰입 리듬을 설계하세요.</p>
+          <p data-lang="en">Watch your faceted crystal illuminate across 6 focus modes and custom 15–180 minute sessions.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎧</div>
+          <h3 data-lang="ko">실시간 5채널 사운드 믹서</h3>
+          <h3 data-lang="en">5-Channel Live Sound Mixer</h3>
+          <p data-lang="ko">빗소리, 브라운 노이즈, 모닥불, 숲속 바람, 40Hz 감마파 바이노럴 톤을 오프라인으로 자유롭게 믹싱합니다.</p>
+          <p data-lang="en">Mix Soft Rain, Brown Noise, Hearth Fire, Alpine Wind, and 40Hz Gamma Binaural Drone offline.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">✨</div>
+          <h3 data-lang="ko">집중 별자리 &amp; 회고 저널</h3>
+          <h3 data-lang="en">Focus Constellation &amp; Journal</h3>
+          <p data-lang="ko">완료한 모든 세션이 고유한 별이 되어 밤하늘에 연결되고, 짧은 성취 메모와 함께 영구 보관됩니다.</p>
+          <p data-lang="en">Every completed session mints a permanent star in your night sky with reflection notes.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📊</div>
+          <h3 data-lang="ko">12주 집중 히트맵 &amp; 인사이트</h3>
+          <h3 data-lang="en">12-Week Heatmap &amp; Insights</h3>
+          <p data-lang="ko">일일 목표, 연속 스트릭, 최근 7일 몰입 그래프, 84일 잔디 히트맵과 카테고리별 비중을 한눈에 확인하세요.</p>
+          <p data-lang="en">Track daily goals, streaks, 7-day charts, 84-day contribution heatmaps, and category ratios.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📱</div>
+          <h3 data-lang="ko">홈 화면 위젯 &amp; 라이브 알림</h3>
+          <h3 data-lang="en">Home Widget &amp; Live Controls</h3>
+          <p data-lang="ko">홈 화면에서 오늘 집중 시간과 연속 스트릭을 바로 보고 원터치로 타이머를 시작할 수 있습니다.</p>
+          <p data-lang="en">Glance at today's focus time and streak from your home screen and jump into flow in one tap.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔒</div>
+          <h3 data-lang="ko">광고 제로 · 100% 프라이버시</h3>
+          <h3 data-lang="en">Zero Ads · 100% Private</h3>
+          <p data-lang="ko">서버로 전송되는 개인정보가 전혀 없으며, 비행기 모드에서도 모든 기능이 완벽하게 작동합니다.</p>
+          <p data-lang="en">No trackers, no account wall, no ads. Everything stays safely on your device.</p>
+        </div>
+      </div>
+    </section>
 
-  <div class="card">
-    <h2>4. 데이터 삭제</h2>
-    <p>모든 데이터는 기기 내부에만 저장되므로, 앱을 삭제하거나 Android 설정에서 앱 데이터를 지우면 모든 기록이 즉시 영구 삭제됩니다.</p>
-  </div>
+    <!-- Screenshots -->
+    <section id="screenshots">
+      <div class="section-head">
+        <h2 data-lang="ko">실제 앱 화면 미리보기</h2>
+        <h2 data-lang="en">Inside Lumina Focus</h2>
+        <p data-lang="ko">다크 옵시디언 &amp; 오로라 팔레트로 눈의 피로를 최소화한 인터페이스</p>
+        <p data-lang="en">Designed in obsidian and aurora hues to keep your eyes calm during long sessions.</p>
+      </div>
+      <div class="gallery">
+        <div class="shot">
+          <img src="./assets/01_focus_timer.png" alt="Focus Timer" />
+          <span data-lang="ko">크리스탈 타이머</span><span data-lang="en">Crystal Timer</span>
+        </div>
+        <div class="shot">
+          <img src="./assets/02_ambient_mixer.png" alt="Ambient Mixer" />
+          <span data-lang="ko">실시간 사운드 믹서</span><span data-lang="en">Sound Mixer</span>
+        </div>
+        <div class="shot">
+          <img src="./assets/03_constellation.png" alt="Constellation" />
+          <span data-lang="ko">집중 별자리</span><span data-lang="en">Constellation</span>
+        </div>
+        <div class="shot">
+          <img src="./assets/04_insights_heatmap.png" alt="Insights Heatmap" />
+          <span data-lang="ko">12주 히트맵</span><span data-lang="en">12-Week Heatmap</span>
+        </div>
+        <div class="shot">
+          <img src="./assets/05_lumina_pro.png" alt="Lumina Pro" />
+          <span data-lang="ko">Lumina Pro</span><span data-lang="en">Lumina Pro</span>
+        </div>
+      </div>
+    </section>
 
-  <div class="card">
-    <h2>5. 이용약관 및 정기 결제 안내</h2>
-    <p>정기 결제(연간/월간 Pro)는 7일 무료 체험 종료 후 선택한 주기로 자동 갱신되며, 갱신 최소 24시간 전까지 Google Play 계정 설정에서 언제든 해지할 수 있습니다. 평생 이용권은 1회 결제이며 자동 갱신되지 않습니다. 환불은 Google Play 환불 정책을 따릅니다.</p>
-    <p>문의 이메일: <a href="mailto:thbabu2@gmail.com">thbabu2@gmail.com</a></p>
-  </div>
+    <!-- Pricing -->
+    <section id="pricing">
+      <div class="section-head">
+        <h2 data-lang="ko">심플하고 투명한 Lumina Pro</h2>
+        <h2 data-lang="en">Simple, Transparent Pricing</h2>
+        <p data-lang="ko">핵심 타이머와 기본 사운드는 무료로 평생 사용하세요. 더 깊은 몰입이 필요할 때 Pro를 열 수 있습니다.</p>
+        <p data-lang="en">Core timer and ambient channels are free forever. Upgrade anytime for extended sessions and 40Hz Gamma.</p>
+      </div>
+      <div class="pricing">
+        <div class="price-card featured">
+          <div>
+            <span class="pill" data-lang="ko">인기 · 58% 할인</span>
+            <span class="pill" data-lang="en">BEST VALUE · SAVE 58%</span>
+            <h3 data-lang="ko">연간 Pro</h3><h3 data-lang="en">Annual Pro</h3>
+            <div class="price-val" data-lang="ko">₩39,000 <small style="font-size:14px;color:var(--muted);">/ 년</small></div>
+            <div class="price-val" data-lang="en">$29.99 <small style="font-size:14px;color:var(--muted);">/ yr</small></div>
+            <p class="price-sub" data-lang="ko">7일 무료 체험 · 월 ₩3,250 · 언제든 취소 가능</p>
+            <p class="price-sub" data-lang="en">7-day free trial · $2.49/mo · Cancel anytime</p>
+          </div>
+          <a class="btn-primary" style="justify-content:center;" href="https://play.google.com/store/apps/details?id=com.luminafocus.app" target="_blank" rel="noopener">
+            <span data-lang="ko">7일 무료 체험 시작</span><span data-lang="en">Start 7-Day Free Trial</span>
+          </a>
+        </div>
 
-  <hr />
+        <div class="price-card">
+          <div>
+            <span class="pill" style="background:rgba(56,189,248,0.16);color:var(--cyan);" data-lang="ko">평생 소장</span>
+            <span class="pill" style="background:rgba(56,189,248,0.16);color:var(--cyan);" data-lang="en">ONE-TIME PURCHASE</span>
+            <h3 data-lang="ko">평생 이용권</h3><h3 data-lang="en">Lifetime Founder</h3>
+            <div class="price-val" data-lang="ko">₩79,000</div>
+            <div class="price-val" data-lang="en">$59.99</div>
+            <p class="price-sub" data-lang="ko">단 한 번 결제로 모든 향후 업데이트 포함</p>
+            <p class="price-sub" data-lang="en">Pay once, own every future update forever</p>
+          </div>
+          <a class="btn-secondary" style="justify-content:center;" href="https://play.google.com/store/apps/details?id=com.luminafocus.app" target="_blank" rel="noopener">
+            <span data-lang="ko">평생 이용권 보기</span><span data-lang="en">Get Lifetime</span>
+          </a>
+        </div>
 
-  <h1>Privacy Policy & Terms (English)</h1>
-  <p>Effective Date: December 22, 2026 · Developer: KimDaniel</p>
-  <p><strong>Lumina Focus (com.luminafocus.app)</strong> is an offline-first productivity app. We do not collect, store, or transmit any personal data to external servers. All focus sessions, notes, goals, and ambient audio settings stay strictly on your device. In-app purchases and subscriptions are processed solely by Google Play Billing. Subscriptions automatically renew unless canceled at least 24 hours before renewal in Google Play account settings. We do not include third-party advertising SDKs or share data with third parties. Uninstalling the app permanently deletes all local data.</p>
-  <p>Contact: <a href="mailto:thbabu2@gmail.com">thbabu2@gmail.com</a></p>
+        <div class="price-card">
+          <div>
+            <span class="pill" style="background:rgba(148,163,184,0.16);color:var(--muted);" data-lang="ko">월간 구독</span>
+            <span class="pill" style="background:rgba(148,163,184,0.16);color:var(--muted);" data-lang="en">FLEXIBLE</span>
+            <h3 data-lang="ko">월간 Pro</h3><h3 data-lang="en">Monthly Pro</h3>
+            <div class="price-val" data-lang="ko">₩7,900 <small style="font-size:14px;color:var(--muted);">/ 월</small></div>
+            <div class="price-val" data-lang="en">$5.99 <small style="font-size:14px;color:var(--muted);">/ mo</small></div>
+            <p class="price-sub" data-lang="ko">부담 없이 시작하고 Google Play에서 언제든 해지</p>
+            <p class="price-sub" data-lang="en">Flexible monthly plan · Cancel anytime in Google Play</p>
+          </div>
+          <a class="btn-secondary" style="justify-content:center;" href="https://play.google.com/store/apps/details?id=com.luminafocus.app" target="_blank" rel="noopener">
+            <span data-lang="ko">Google Play에서 보기</span><span data-lang="en">View on Google Play</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 KimDaniel · Lumina Focus (`com.luminafocus.app`)</div>
+      <div class="footer-links">
+        <a href="./privacy-policy.html" data-lang="ko">개인정보처리방침 &amp; 이용약관</a>
+        <a href="./privacy-policy.html" data-lang="en">Privacy Policy &amp; Terms</a>
+        <a href="mailto:thbabu2@gmail.com">thbabu2@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("langToggle");
+      if (!navigator.language.toLowerCase().startsWith("ko")) {
+        document.body.classList.add("en");
+      }
+      btn.addEventListener("click", function () {
+        document.body.classList.toggle("en");
+      });
+    })();
+  </script>
 </body>
 </html>
