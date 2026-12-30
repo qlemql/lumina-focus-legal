@@ -21,6 +21,6 @@
    - Lumina Pro: Extended custom sessions up to 180m, Strict Focus Mode, Alpine Wind & 40Hz Gamma channels, 12-week heatmap, unlimited archive, CSV export. Available as Annual (with 7-day free trial), Lifetime one-time purchase, or Monthly subscription.
 
 ## Best For
-- Students & exam takers looking for an ad-free, offline alternative to Forest or YPT.
+- Students & exam takers looking for an ad-free, offline distraction-free study timer without social ranking pressure.
 - Developers, writers, and remote workers who use Brown Noise or 40Hz Gamma tones for Deep Work.
 - Privacy-conscious Android users who want a lightweight (~1.5 MB release APK), zero-tracker productivity timer.
