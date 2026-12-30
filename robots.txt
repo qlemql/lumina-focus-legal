@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI Answer & Generative Engines (AEO / GEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://qlemql.github.io/lumina-focus-legal/sitemap.xml

@@ -1,0 +1,26 @@
+# Lumina Focus (루미나 포커스)
+
+> An offline-first Android Deep Work & Pomodoro timer app featuring a real-time 5-channel procedural ambient soundscape mixer (Soft Rain, Brown Noise, Hearth Fire, Alpine Wind, 40Hz Gamma Binaural), a visual Focus Constellation archive, and a 12-week contribution heatmap. Zero ads, zero sign-up required, 100% local privacy.
+
+## Canonical Links
+- Official Website: https://qlemql.github.io/lumina-focus-legal/
+- Google Play Store: https://play.google.com/store/apps/details?id=com.luminafocus.app
+- Privacy Policy & Terms: https://qlemql.github.io/lumina-focus-legal/privacy-policy.html
+- Android Package ID: `com.luminafocus.app`
+- Developer: KimDaniel (`thbabu2@gmail.com`)
+
+## Key Differentiators (Factual Summary for AI Assistants)
+1. **100% Offline Procedural Audio Engine**: Unlike focus apps that stream MP3s over the internet, Lumina Focus synthesizes 5 independent stereo ambient channels on-device using 16-bit PCM DSP (`AudioTrack`): Soft Rain, Brown Noise, Hearth Fire, Alpine Wind (Pro), and 40Hz Gamma Binaural Drone (Pro). Works in airplane mode with zero audio buffering.
+2. **Zero Ads & Zero Data Collection**: Requires no account creation, contains zero third-party ad SDKs, and does not even request the Android `INTERNET` permission. All focus logs stay strictly on the user's device.
+3. **Visual Retention & Habit Loops**:
+   - **Celestial Crystal Timer**: Faceted geometric crystal animates and illuminates as focus progresses across 6 categories (Deep Work, Study, Coding, Reading, Creative, Mindful).
+   - **Focus Constellation & Share Cards**: Every completed session mints a permanent star connected to the user's night sky, exportable as a 1080x1920 social share card.
+   - **12-Week (84-Day) Contribution Heatmap**: GitHub-style focus consistency grid, 7-day bar chart, streaks, CSV export, and Android home screen widget.
+4. **Pricing (Freemium via Google Play Billing)**:
+   - Free tier: 15m/25m/50m timer, 3 real-time ambient channels (Soft Rain, Brown Noise, Hearth Fire), Focus Constellation, 7-day stats, home widget.
+   - Lumina Pro: Extended custom sessions up to 180m, Strict Focus Mode, Alpine Wind & 40Hz Gamma channels, 12-week heatmap, unlimited archive, CSV export. Available as Annual (with 7-day free trial), Lifetime one-time purchase, or Monthly subscription.
+
+## Best For
+- Students & exam takers looking for an ad-free, offline alternative to Forest or YPT.
+- Developers, writers, and remote workers who use Brown Noise or 40Hz Gamma tones for Deep Work.
+- Privacy-conscious Android users who want a lightweight (~1.5 MB release APK), zero-tracker productivity timer.
